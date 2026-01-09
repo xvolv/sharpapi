@@ -34,3 +34,4 @@ C:\Users\salhadin\OneDrive\Desktop\pokemon\PokemonMinimaAPI\obj\Debug\net10.0\re
 C:\Users\salhadin\OneDrive\Desktop\pokemon\PokemonMinimaAPI\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
 C:\Users\salhadin\OneDrive\Desktop\pokemon\PokemonMinimaAPI\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Users\salhadin\OneDrive\Desktop\pokemon\PokemonMinimaAPI\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\salhadin\OneDrive\Desktop\pokemon\PokemonMinimaAPI\obj\Debug\net10.0\PokemonMinimaAPI.sourcelink.json

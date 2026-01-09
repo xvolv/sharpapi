@@ -1,44 +1,43 @@
 using Microsoft.AspNetCore.Mvc;
 [ApiController]
 [Route("api/[controller]")]
-public class PokemonController : ControllerBase{
-    private static readonly List<Pokemon> pokemons= new List<Pokemon>();
-    [HttpGet]
-    public ActionResult GetAll() => Ok(pokemons);
-    [HttpGet("{name}")]
-    public ActionResult GetByName(string name){
-        var pokemon = pokemons.FirstOrDefault(p=>p.Name.Equals(name, StringComparison.OrdinalIgnoreCase));
-       if(pokemon != null){
-        return Ok(pokemon);
-       } else {
-        return NotFound();
-       }
+public class PokemonController : ControllerBase
+{
+    private readonly PokemonService _service;
+
+    public PokemonController(PokemonService service)
+    {
+        _service = service;
     }
-    [HttpPost]
-    public ActionResult Create(Pokemon newPokemon){
-        pokemons.Add(newPokemon);
+
+    [HttpGet] public IActionResult GetAll() => Ok(_service.GetAll());
+    
+    [HttpGet("{name}")] 
+    public IActionResult GetByName(string name) 
+    {
+        var pokemon = _service.GetByName(name);
+        return pokemon != null ? Ok(pokemon) : NotFound();
+    }
+    
+    [HttpPost] 
+    public IActionResult Create([FromBody] Pokemon newPokemon)
+    {
+        _service.Add(newPokemon);
         return CreatedAtAction(nameof(GetByName), new { name = newPokemon.Name }, newPokemon);
     }
-    [HttpDelete("{name}")]
-    public ActionResult Delete(string name){
-        var PokemonToDelete = pokemons.FirstOrDefault(p=>p.Name.Equals(name, StringComparison.OrdinalIgnoreCase));
-        if(PokemonToDelete is not null){
-            pokemons.Remove(PokemonToDelete);
-            return Ok(pokemons);
-        }
-        return NotFound();
+    
+    [HttpDelete("{name}")] 
+    public IActionResult Delete(string name)
+    {
+        _service.Delete(name);
+        return Ok(_service.GetAll());
     }
+    
     [HttpPost("{name}/train/{amount}")]
-    public IActionResult Train(string name, int amount){
-        var pokemon= pokemons.FirstOrDefault(p=>p.Name.Equals(name, StringComparison.OrdinalIgnoreCase));
-        if(pokemon is not null){
-            pokemon.GainExperience(amount);
-            return Ok(pokemon);
-        }
-        return NotFound();
+    public IActionResult Train(string name, int amount)
+    {
+        _service.Train(name, amount);
+        var pokemon = _service.GetByName(name);
+        return pokemon != null ? Ok(pokemon) : NotFound();
     }
-
-
-
-
 }

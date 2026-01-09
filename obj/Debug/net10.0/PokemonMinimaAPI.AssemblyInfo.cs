@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PokemonMinimaAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+77b3c9d5a10fa18798ac7ffc1c6bda96458f6912")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3f1e3403be2ee7e5a6f288397f10b1485c1ae90f")]
 [assembly: System.Reflection.AssemblyProductAttribute("PokemonMinimaAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PokemonMinimaAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

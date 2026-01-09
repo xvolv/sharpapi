@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PokemonMinimaAPI", "PokemonMinimaAPI.csproj", "{76E0D544-8D43-D53F-4099-88E6FAA4CDAE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{76E0D544-8D43-D53F-4099-88E6FAA4CDAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76E0D544-8D43-D53F-4099-88E6FAA4CDAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76E0D544-8D43-D53F-4099-88E6FAA4CDAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76E0D544-8D43-D53F-4099-88E6FAA4CDAE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3F08FCEF-504C-4EF4-BDC5-3EE9628AF34F}
+	EndGlobalSection
+EndGlobal

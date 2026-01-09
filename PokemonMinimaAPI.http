@@ -1,0 +1,6 @@
+@PokemonMinimaAPI_HostAddress = http://localhost:5287
+
+GET {{PokemonMinimaAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
